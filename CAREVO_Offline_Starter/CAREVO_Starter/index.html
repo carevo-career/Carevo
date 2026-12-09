@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <title>CAREVO — Your future. Your direction.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="CAREVO home">CAREVO<span>.</span></a>
+    <span class="top-note">CAREER DISCOVERY</span>
+  </header>
+
+  <main>
+    <section id="home" class="screen hero">
+      <div class="eyebrow"><span class="pulse"></span> YOUR PERSONAL CAREER COMPASS</div>
+      <h1>Your future.<br><span>Your direction.</span></h1>
+      <p class="lead">Discover career paths that connect with your interests, strengths and ambitions.</p>
+      <div class="hero-actions">
+        <button id="startBtn" class="btn primary">Start my assessment <span aria-hidden="true">→</span></button>
+        <span class="microcopy">About 3 minutes · No account needed</span>
+      </div>
+      <div class="feature-row">
+        <div class="feature"><span class="feature-icon">◎</span><div><b>Know yourself</b><small>Explore what motivates you</small></div></div>
+        <div class="feature"><span class="feature-icon">⌁</span><div><b>Explore paths</b><small>Discover possible directions</small></div></div>
+        <div class="feature"><span class="feature-icon">↗</span><div><b>Plan ahead</b><small>See practical next steps</small></div></div>
+      </div>
+      <p class="privacy-note">Private by design. Your answers stay in this browser.</p>
+    </section>
+
+    <section id="assessment" class="screen hidden">
+      <div class="assessment-head">
+        <div><div class="eyebrow">CAREVO ASSESSMENT</div><h2>Let's understand you.</h2></div>
+        <button id="exitBtn" class="text-btn">Exit</button>
+      </div>
+      <div class="progress-meta"><span id="stepLabel">QUESTION 1 OF 8</span><span id="percentLabel">13%</span></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div class="question-card">
+        <div class="question-kicker" id="questionCategory">YOUR INTERESTS</div>
+        <h3 id="questionText">Loading question…</h3>
+        <p class="question-hint">Choose the answer that feels most like you.</p>
+        <div id="options" class="options"></div>
+      </div>
+      <div class="assessment-actions">
+        <button id="backBtn" class="btn secondary" disabled>Back</button>
+        <button id="nextBtn" class="btn primary" disabled>Continue <span>→</span></button>
+      </div>
+      <p class="privacy-note">There are no right or wrong answers.</p>
+    </section>
+
+    <section id="results" class="screen hidden">
+      <div class="eyebrow"><span class="pulse"></span> YOUR CAREVO PROFILE</div>
+      <h2 class="result-heading">Your possibilities<br><span>start here.</span></h2>
+      <p class="lead result-lead">These career areas may connect with the preferences you shared. Treat them as starting points to explore, not fixed decisions.</p>
+      <div class="profile-panel">
+        <div class="panel-label">YOUR INTEREST PROFILE</div>
+        <div id="profileSummary" class="profile-summary"></div>
+        <div id="scoreBars" class="score-bars"></div>
+      </div>
+      <div class="recommendation-heading"><div><div class="eyebrow">YOUR MATCHES</div><h2>Career directions to explore</h2></div></div>
+      <div id="careerResults" class="career-results"></div>
+      <div class="next-steps">
+        <div class="panel-label">A GOOD NEXT STEP</div>
+        <p>Pick one career that interests you. Talk to someone working in that field, explore its study requirements, and try a beginner project or activity.</p>
+      </div>
+      <p class="disclaimer">CAREVO provides general career exploration guidance, not a psychological assessment or a guarantee of career success. Consider your academic context, local requirements, finances and advice from trusted teachers or counsellors before making decisions.</p>
+      <div class="result-actions">
+        <button id="restartBtn" class="btn primary">Retake assessment ↻</button>
+        <button id="printBtn" class="btn secondary">Print / Save report</button>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>CAREVO<span class="dot">.</span></span><span>Career discovery, made clearer.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
